@@ -1,6 +1,5 @@
 
 <?php
-
 /**
  * MDRRMO Emergency Reporting API
  * POST /api/incidents/create.php
